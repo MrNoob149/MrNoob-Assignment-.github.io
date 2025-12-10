@@ -1,0 +1,76 @@
+header {
+    background: gray;
+    height: 50px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding:  20px;
+    box-sizing: border-box;
+}
+
+
+.left {
+    display: flex;
+    flex-direction: column;
+}
+
+.right {
+    display: flex;
+    gap: 20px;
+    background: #ddd;
+}
+.companyX {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.image2 {
+    justify-content: center;
+    width: 100%;
+}
+body {
+    width: 1200px;
+    margin: 80px auto 0; /* space for fixed header */
+    background: whitesmoke;
+}
+p {
+    padding: 10px;
+    margin: 5px;
+}
+
+.companyX {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.products {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.product {
+    border: 1px solid black;
+    padding: 15px;
+    width: 30%;
+}
+
+.product h2 {
+    margin-top: 0;
+}
+.image5 {
+    justify-content: center;
+    width: 100%;
+
+span {
+     background: darkgray;
+     border: 1px solid black;
+}
